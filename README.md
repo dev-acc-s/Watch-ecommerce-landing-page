@@ -2,9 +2,22 @@
 
 A premium watch e-commerce landing page inspired by luxury product design, featuring elegant typography, dark aesthetics, gold accents, smooth animations, and interactive shopping experiences.
 
-The project recreates a Figma-based design using **HTML, CSS, and Vanilla JavaScript**, alongside a separate **React implementation**, with an emphasis on visual fidelity, responsive layouts, and engaging interactions.
+The project recreates a Figma-based design using **HTML, CSS, and Vanilla JavaScript**, alongside a separate , with an emphasis on visual fidelity, responsive layouts, and engaging interactions.
 
-## ✨ Features
+<table>
+    <tr>
+        <td>
+            <img src="demo-img/watch-shop-img01.png" style="width:100%" />
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="demo-img/watch-shop-img02.png" style="width:100%" />
+        </td>
+    </tr>
+</table>
+
+## Features
 
 - **Luxury Hero Section** — Elegant product presentation with an animated promotional countdown.
 - **Scroll-Triggered Animations** — Progressive reveal of product specifications and visual elements.
@@ -19,7 +32,7 @@ The project recreates a Figma-based design using **HTML, CSS, and Vanilla JavaSc
 - **Responsive Layout** — Adaptable presentation across desktop, tablet, and mobile devices.
 - **Interactive UI Elements** — Hover effects, animated buttons, transitions, and visual feedback.
 
-## 🎨 Design System
+## Design System
 
 | Property | Color |
 |---|---|
@@ -33,7 +46,7 @@ The project recreates a Figma-based design using **HTML, CSS, and Vanilla JavaSc
 
 The visual language combines minimalism, dark surfaces, warm metallic accents, and subtle motion to create a refined product-focused experience.
 
-## 🛠️ Technologies
+## Technologies
 
 ### Vanilla Implementation
 - HTML5
@@ -41,13 +54,6 @@ The visual language combines minimalism, dark surfaces, warm metallic accents, a
 - JavaScript
 - Intersection Observer API
 - CSS Animations and Transitions
-
-### React Implementation
-- React
-- JavaScript / JSX
-- CSS3
-- Vite
-
 
 
 ## Getting Started
